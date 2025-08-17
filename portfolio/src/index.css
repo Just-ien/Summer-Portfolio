@@ -1,0 +1,53 @@
+
+@font-face{
+    font-family: "Determination";
+    src: url("../assets/PixelOperatorMonoHB8.ttf")
+}
+
+
+body{
+    overflow: hidden;
+    margin: 0;
+    background-image: url("../assets/background.gif");
+    background-position: center;
+    background-size: cover;
+}
+
+/* container css */
+.container{
+    width: 300px;
+    height: 300px;
+    border: 3px solid white;
+    z-index: 1000;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    align-content: center;
+    text-align: center;
+    border-radius: 1.5%;
+    transition: width 1s ease-in-out, height 1s ease-in-out;
+}
+
+.btnView{
+    width: 100px;
+    height: 30px;
+    font-size: 1.4em;
+    font-family: Georgia;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+    border: 2px inset black;
+    border-radius: 5%;
+}
+
+
+
+
+/* container css end */
+
+.canvas{
+    /* position:absolute; */
+    /* top: 0; */
+}
